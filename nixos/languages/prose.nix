@@ -11,6 +11,6 @@
     markdownlint-cli2
     # Typst
     unstable.typst
-    tinymist
+    unstable.tinymist
   ];
 }

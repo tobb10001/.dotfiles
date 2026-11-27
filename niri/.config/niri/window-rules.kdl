@@ -6,8 +6,8 @@ window-rule {
   default-column-width {}
 }
 
+// Applications that have their own transparency implemented.
 window-rule {
-  // Applications that have their own transparency implemented.
   match app-id=r#"^org\.wezfurlong\.wezterm$"#
   match app-id=r#"^com.mitchellh.ghostty$"#
   match app-id=r#"^zen$"#
@@ -59,4 +59,15 @@ window-rule {
 layer-rule {
     match namespace="^noctalia-overview*"
     place-within-backdrop true
+}
+
+// Windows that are off screen aren't rendered with the same framerate,
+// meaning that recording them will have a lower framerate as well.
+// https://github.com/niri-wm/niri/issues/539?utm_source=chatgpt.com
+// Apparently, setting the refresh rate on OBS explicitly fixes this.
+window-rule {
+  match app-id="com.obsproject.Studio"
+  // But the PR is not merged yet. Let's see.
+  // force-render true
+  // force-render-fps 60
 }

@@ -358,7 +358,8 @@ binds {
     // Print { screenshot; }
     // Mod+Shift+S { spawn-sh "grim -g \"$(slurp)\" - | wl-copy"; }
     // Mod+S { spawn-sh "wl-paste | swappy -f -"; }
-    Print { spawn-sh "grim -g \"$(slurp)\" - | satty --disable-notifications --filename -"; }
+    // Print { spawn-sh "grim -g \"$(slurp)\" - | satty --disable-notifications --filename -"; }
+    Print { spawn "noctalia" "msg" "annotate" "--copy-to-clipboard"; }
     Ctrl+Print { screenshot-screen; }
     Alt+Print { screenshot-window; }
 

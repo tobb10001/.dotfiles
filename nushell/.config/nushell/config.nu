@@ -9,6 +9,7 @@ $env.XDG_DATA_HOME = $env.HOME | path join ".local/share"
 $env.XDG_STATE_HOME = $env.HOME | path join ".local/state"
 
 $env.GRB_LICENSE_FILE = $env.HOME | path join ".config" "gurobi" "gurobi.lic"
+$env.RIPGREP_CONFIG_PATH = $env.XDG_CONFIG_HOME | path join "ripgrep/config"
 
 alias clip = wl-copy
 alias diff = diff -W (tput cols)

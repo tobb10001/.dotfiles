@@ -32,7 +32,6 @@ config.warn_about_missing_glyphs = false
 -- Colors & Background
 config.window_background_image = nil
 -- config.color_scheme = "Tokyo Night"
-config.color_scheme = "Noctalia"
 config.window_background_opacity = OPACITY
 config.text_background_opacity = 1
 

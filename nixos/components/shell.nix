@@ -25,20 +25,21 @@
     eza
     fd
     file
+    gnumake
+    go-task
     graphviz
     imagemagick
     jless
     jq
     lazygit
     libqalculate
-    gnumake
     moreutils # contains sponge
     parallel-full
+    pre-commit
     progress
     ripgrep
     socat
     stow
-    go-task
     tldr
     translate-shell
     watchexec
@@ -54,6 +55,7 @@
     dig
     exiftool
     ipcalc
+    opencode
     openssl
     pandoc
     pciutils

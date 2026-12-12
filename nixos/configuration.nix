@@ -29,9 +29,6 @@
     ./languages/prose.nix
     ./languages/python.nix
     ./languages/rust.nix
-    ./study/cyberphysical_systems.nix
-    ./study/geogebra.nix
-    ./study/optimization_methods.nix
     ./study/zotero.nix
   ];
 
@@ -70,13 +67,6 @@
     };
   };
   boot.initrd.systemd.enable = true;
-
-  swapDevices = [
-    {
-      device = "/var/lib/swapfile";
-      size = 32 * 1024; # 32 GB in MB
-    }
-  ];
 
   hardware.enableRedistributableFirmware = true;
   hardware.ipu6 = {

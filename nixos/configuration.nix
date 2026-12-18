@@ -18,6 +18,7 @@
     ./proton-vpn.nix
     ./printing.nix
     ./components/blog.nix
+    ./components/handbrake.nix
     ./components/neovim.nix
     ./components/shell.nix
     ./components/virtualisation.nix
@@ -29,6 +30,7 @@
     ./languages/prose.nix
     ./languages/python.nix
     ./languages/rust.nix
+    ./study/writing.nix
     ./study/zotero.nix
   ];
 

@@ -128,7 +128,6 @@ in
     libsecret
     logiops
     mimeo
-    networkmanagerapplet
     nextcloud-client
     unstable.nirius
     obs-studio

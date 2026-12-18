@@ -15,26 +15,26 @@ return {
             },
           },
         },
-        harper_ls = {
-          settings = {
-            ["harper-ls"] = {
-              linters = {
-                LongSentences = false,
-                AvoidCurses = false,
-              },
-              dialect = "British",
-            },
-          },
-          filetypes = { "asciidoc", "gitcommit", "markdown", "typst" },
-        },
+        -- harper_ls = {
+        --   settings = {
+        --     ["harper-ls"] = {
+        --       linters = {
+        --         LongSentences = false,
+        --         AvoidCurses = false,
+        --       },
+        --       dialect = "British",
+        --     },
+        --   },
+        --   filetypes = { "asciidoc", "gitcommit", "markdown", "typst" },
+        -- },
         ltex_plus = {
           on_attach = function(client, bufnr)
             require("ltex_extra").setup(client, bufnr)
           end,
-          filetypes = { "tex" }, -- Use Harper for everything else.
+          -- filetypes = { "tex" }, -- Use Harper for everything else.
           settings = {
             ltex = {
-              language = "en",
+              language = "en-GB",
             },
           },
         },
@@ -60,6 +60,9 @@ return {
             exportPdf = "onSave",
             formatterMode = "typstyle",
           },
+        },
+        vale_ls = {
+          filetypes = { "asciidoc", "markdown", "text", "tex", "typst", "rst", "html", "xml" },
         },
       },
     },
